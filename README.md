@@ -7,7 +7,7 @@
 * I’m currently focused on learning Python, CSS, Golang, and C#.
 * I'm always happy to chat about machine learning, deep learning, or anything related to AI and Software Engineering.
 * The best way to reach me is at: **dithienan03@gmail.com**
-* You can check out my experience and projects here: **https://drive.google.com/drive/u/0/folders/1JRIUtaWRHcM_CAvJDKy75JCp7vjtOXYM**
+* You can check out my experience and projects here: **https://portfolio.dinhthienan203.id.vn/**
 
 ###
 <a href="https://github.com/ryo-ma/github-profile-trophy"><h2>Github Profile Trophy</h2></a>
